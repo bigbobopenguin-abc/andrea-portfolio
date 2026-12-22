@@ -173,3 +173,14 @@ html body .aw-section{padding-top:64px!important;padding-bottom:64px!important}
 @media(max-width:900px){.about-v3 .ab-polaroid{width:min(300px,86%)}}
 .about-v3 .ab-polaroid{rotate:-2.5deg;transition:rotate .35s cubic-bezier(.2,.8,.2,1),translate .35s,opacity .65s,transform .65s}
 .about-v3 .ab-polaroid:hover{rotate:0deg;translate:0 -4px}
+
+/* All Projects: three cards per row */
+.all-projects-page .project-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px!important}
+.all-projects-page .project-card{grid-column:auto!important}
+.all-projects-page .project-media{height:200px!important}
+.all-projects-page .project-body{padding:20px!important}
+.all-projects-page .project-body h3{font-size:clamp(1.2rem,1.6vw,1.5rem)!important;line-height:1.2!important;letter-spacing:-.025em!important}
+.all-projects-page .project-body p{font-size:.88rem!important;line-height:1.6!important}
+.all-projects-page .open-row{padding-top:16px!important}
+@media(max-width:1050px){.all-projects-page .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:680px){.all-projects-page .project-grid{grid-template-columns:1fr!important}}
